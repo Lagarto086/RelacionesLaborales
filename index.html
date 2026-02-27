@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Grilla Académica</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="with-fixed-bar">
+    <header class="top-bar">
+      <div class="top-content">
+        <span class="nombre">Martin</span>
+        <span class="creditos">
+          Total de Créditos: <span id="totalCreditos">0</span>
+          <div class="progress-container">
+            <div class="progress-bar" id="progressBar"></div>
+          </div>
+          <div class="progress-text">
+            <span id="progressPercent">0%</span> completado
+          </div>
+        </span>
+      </div>
+    </header>
+
+    <h1>Grilla de Carrera</h1>
+
+    <section class="extra-section">
+      <h2>Créditos Extra</h2>
+      <input
+        type="number"
+        id="extraCreditos"
+        min="0"
+        placeholder="Ingresar créditos extra"
+      />
+      <button id="resetBtn">Resetear Progreso</button>
+    </section>
+    <!-- Ciclo Formación Básica -->
+    <section>
+      <h2>Ciclo de Formación Básica</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Unidad Curricular</th>
+            <th>Semestre</th>
+            <th>Créditos</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Historia del Derecho</td>
+            <td>1º</td>
+            <td class="credit-cell">4</td>
+          </tr>
+          <tr>
+            <td>Teoría General del Derecho</td>
+            <td>1º</td>
+            <td class="credit-cell">4</td>
+          </tr>
+          <tr>
+            <td>Principios de Derecho Constitucional</td>
+            <td>1º</td>
+            <td class="credit-cell">9</td>
+          </tr>
+          <tr>
+            <td>Derechos Sociales</td>
+            <td>1º</td>
+            <td class="credit-cell">9</td>
+          </tr>
+          <tr>
+            <td>Fundamentos Filosóficos de las Relaciones Laborales</td>
+            <td>2º</td>
+            <td class="credit-cell">9</td>
+          </tr>
+          <tr>
+            <td>Historia del Pensamiento Político y Social</td>
+            <td>2º</td>
+            <td class="credit-cell">4</td>
+          </tr>
+          <tr>
+            <td>Introducción a la Investigación</td>
+            <td>2º</td>
+            <td class="credit-cell">5</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Ciclo Estudios Orientados -->
+    <section>
+      <h2>Ciclo de Estudios Orientados</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Unidad Curricular</th>
+            <th>Semestre</th>
+            <th>Créditos</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Organización del Trabajo</td>
+            <td>3º</td>
+            <td class="credit-cell">8</td>
+          </tr>
+          <tr>
+            <td>Derecho del Trabajo</td>
+            <td>3º</td>
+            <td class="credit-cell">8</td>
+          </tr>
+          <tr>
+            <td>Sociología del Trabajo</td>
+            <td>3º</td>
+            <td class="credit-cell">8</td>
+          </tr>
+          <tr>
+            <td>Estadística</td>
+            <td>3º</td>
+            <td class="credit-cell">8</td>
+          </tr>
+          <tr>
+            <td>Teoría de las Relaciones Laborales</td>
+            <td>4º</td>
+            <td class="credit-cell">8</td>
+          </tr>
+          <tr>
+            <td>Derecho Individual del Trabajo</td>
+            <td>4º</td>
+            <td class="credit-cell">8</td>
+          </tr>
+          <tr>
+            <td>Economía del Trabajo</td>
+            <td>4º</td>
+            <td class="credit-cell">8</td>
+          </tr>
+          <tr>
+            <td>Técnica 1</td>
+            <td>5º</td>
+            <td class="credit-cell">6</td>
+          </tr>
+          <tr>
+            <td>Negociación Colectiva</td>
+            <td>5º</td>
+            <td class="credit-cell">8</td>
+          </tr>
+          <tr>
+            <td>Derecho de la Integración y las Relaciones Laborales</td>
+            <td>5º</td>
+            <td class="credit-cell">4</td>
+          </tr>
+          <tr>
+            <td>Psicología Laboral</td>
+            <td>5º</td>
+            <td class="credit-cell">8</td>
+          </tr>
+          <tr>
+            <td>Gestión Empresarial</td>
+            <td>5º</td>
+            <td class="credit-cell">8</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Ciclo Profesional -->
+    <section>
+      <h2>Ciclo Profesional</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Unidad Curricular</th>
+            <th>Semestre</th>
+            <th>Créditos</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Técnica 2</td>
+            <td>6º</td>
+            <td class="credit-cell">4</td>
+          </tr>
+          <tr>
+            <td>Derecho de las Relaciones Laborales en el Sector Público</td>
+            <td>6º</td>
+            <td class="credit-cell">4</td>
+          </tr>
+          <tr>
+            <td>Derecho de la Empresa</td>
+            <td>6º</td>
+            <td class="credit-cell">4</td>
+          </tr>
+          <tr>
+            <td>Teoría y Método de la Investigación</td>
+            <td>6º</td>
+            <td class="credit-cell">12</td>
+          </tr>
+          <tr>
+            <td>Técnica 3</td>
+            <td>7º</td>
+            <td class="credit-cell">4</td>
+          </tr>
+          <tr>
+            <td>Empleo y Formación Profesional</td>
+            <td>7º</td>
+            <td class="credit-cell">8</td>
+          </tr>
+          <tr>
+            <td>Sociología del Trabajo 2</td>
+            <td>7º</td>
+            <td class="credit-cell">6</td>
+          </tr>
+          <tr>
+            <td>Salud, Seguridad y Prevención</td>
+            <td>7º</td>
+            <td class="credit-cell">6</td>
+          </tr>
+          <tr>
+            <td>Derecho de la Seguridad Social</td>
+            <td>7º</td>
+            <td class="credit-cell">6</td>
+          </tr>
+          <tr>
+            <td>Metodología: Investigación, Docencia y Extensión</td>
+            <td>8º</td>
+            <td class="credit-cell">6</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
